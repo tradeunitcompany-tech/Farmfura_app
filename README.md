@@ -1,338 +1,107 @@
-# Farmfura
+# FARMFURA 🍏
 
-Fresh vegetable delivery app with buyer storefront, Firebase-ready phone OTP login, multilingual UI, cart, checkout, MongoDB-ready backend models, admin pricing, admin order status management, Excel export, and live-location address capture.
+A comprehensive, state-of-the-art ecosystem for fresh vegetable delivery, featuring a Native Android App, a React-based Website, and a robust Node.js Backend.
 
-## ⚡ Quick Start
+## 🚀 Overview
 
-### Development Mode
+FARMFURA is designed to bridge the gap between farms and homes with high hygiene standards and a simple, user-friendly interface.
 
-```bash
-# Install dependencies
-npm run install:all
-
-# Terminal 1: Start Backend
-npm run dev:backend
-
-# Terminal 2: Start Frontend
-npm run dev:frontend
-```
-
-Access:
-- Frontend: http://localhost:5173
-- Admin: http://localhost:3001/admin
-- API: http://localhost:3001/api
+### Key Components:
+1.  **Native Android App:** Built with Kotlin and Jetpack Compose for a premium mobile experience.
+2.  **Web Platform:** React-based frontend for desktop/browser users.
+3.  **Unified Backend:** Node.js/Express server sharing a MongoDB database across all platforms.
+4.  **AI Assistant:** Integrated AI to help users with products and admins with insights.
 
 ---
 
-## 📋 Project Layout
+## 📋 Project Structure
 
 ```text
-Farmfura_NEW/
-  .env                        # Local environment config
-  .env.example                # Environment template
-  setup.js                    # Setup helper script
-  DEPLOYMENT_GUIDE.md         # Full deployment guide
-  API_DOCUMENTATION.md        # API reference
-  package.json                # Root deploy scripts
-  Procfile                    # Server host start command
-  frontend/                   # React + Vite buyer app
-  backend/                    # Express API + admin panel
+FARMFURA_NEW/
+├── MOBILE_APP/
+│   ├── android/              # Native Android (Kotlin + Jetpack Compose)
+│   └── backend/              # Mobile-optimized Node.js API
+├── WEBSITE/
+│   ├── frontend/             # React + Vite Buyer platform
+│   └── backend/              # Node.js API + Admin Dashboard
+├── SHARED_DATABASE/          # Shared data models and logic
+├── build.gradle.kts          # Root Gradle configuration
+└── package.json              # Root script manager
 ```
-
-In production, one Express server serves:
-- Buyer app: `/`
-- Admin panel: `/admin`
-- API: `/api/...`
 
 ---
 
-## 🛠️ Setup MongoDB & Firebase
+## 📱 Mobile App (Native Android)
 
-### Option 1: Quick Setup (Recommended)
+Built for speed and reliability, the mobile app provides a seamless shopping experience.
 
+### Features:
+- **Attractive UI:** Faded brand logo backgrounds and high-quality vegetable imagery.
+- **Smart Login:** Google Login integration + Phone OTP verification.
+- **Multilingual:** Supports English, Kannada, and Hindi.
+- **Shop & Cart:** Real-time stock updates, quantity selectors, and persistent cart.
+- **Checkout:** Integrated live location capture, delivery slot selection, and multiple payment modes (COD, UPI, Card).
+- **Order History:** Visual status tracking and "Buy Again" functionality.
+
+### Setup (Android):
+1. Open the root `FARMFURA_NEW` folder in Android Studio.
+2. Sync Gradle (using Gradle 8.7+).
+3. Update your `LOCAL_BASE_URL` in `Config.kt` to your computer's IP address if testing on a physical phone.
+4. Run on your device!
+
+---
+
+## 💻 Web Platform
+
+A feature-rich web experience for both buyers and administrators.
+
+### Buyer Platform:
+- Product browsing by category.
+- Easy cart management and checkout.
+- Multi-language support.
+
+### Admin Dashboard:
+- **Pricing Control:** Update daily vegetable prices instantly.
+- **Order Pipeline:** Manage orders from 'Pending' to 'Delivered'.
+- **Excel Export:** Download complete order history for offline processing.
+- **AI Analytics:** Get smart insights on sales and inventory.
+
+---
+
+## 🛠️ Global Setup
+
+### Prerequisites:
+- Node.js (v20+)
+- Android Studio (Ladybug or newer)
+- Java 21
+
+### Quick Start:
 ```bash
-# Run interactive setup
-node setup.js
-```
+# Install all dependencies (Web + Mobile Backend)
+npm run install:all
 
-### Option 2: Manual Setup
+# Start Web Backend (Port 3001)
+npm run dev:web-backend
 
-See **DEPLOYMENT_GUIDE.md** for step-by-step instructions:
-1. [MongoDB Atlas Setup](DEPLOYMENT_GUIDE.md#mongodb-atlas-setup)
-2. [Firebase Admin SDK Setup](DEPLOYMENT_GUIDE.md#firebase-admin-sdk-setup)
-3. [Local Development Setup](DEPLOYMENT_GUIDE.md#local-development-setup)
+# Start Mobile Backend (Port 3002)
+npm run dev:mobile-backend
 
----
-
-## 🚀 Deploy to Production
-
-### Supported Platforms
-- ✅ **Render.com** (recommended)
-- ✅ **Railway.app**
-- ✅ **Heroku**
-- ✅ **Own VPS (Ubuntu)**
-
-Full deployment guide: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md#production-deployment)
-
-### Quick Deploy (Render)
-
-1. Push to GitHub
-2. Connect repository to Render
-3. Set environment variables (see `.env.example`)
-4. Deploy (auto-deploys on push)
-
-Environment variables needed:
-```
-JWT_SECRET=<long-random-string>
-ADMIN_PHONE_PEPPER=<secret>
-ADMIN_PHONE_HASH=<hash>
-MONGO_URI=<mongodb-atlas-uri>
-FIREBASE_SERVICE_ACCOUNT_JSON=<json-string>
+# Start Web Frontend
+npm run dev:web-frontend
 ```
 
 ---
 
-## 📊 Features
-
-### Buyer App
-- ✅ Phone OTP login (Firebase or backend)
-- ✅ Product browsing with categories
-- ✅ Multilingual UI (English, Kannada, Hindi)
-- ✅ Shopping cart
-- ✅ Address management
-- ✅ Live location capture
-- ✅ Order tracking
-- ✅ Payment methods (COD, UPI, Card)
-
-### Admin Panel
-- ✅ Dashboard with statistics
-- ✅ Product pricing management
-- ✅ Order management & status updates
-- ✅ **Excel export** of orders with quantities
-- ✅ Custom vegetable management
-- ✅ Delivery charge settings
-
-### Backend
-- ✅ Express.js API
-- ✅ **MongoDB** for orders (production)
-- ✅ **Firebase** OTP authentication
-- ✅ JWT token-based auth
-- ✅ CORS enabled
-- ✅ Error handling & validation
-
----
-
-## 📁 Database
-
-### MongoDB
-- Used for orders (production)
-- Collections:
-  - `orders` - Order documents
-  - `users` - User profiles
-  - `products` - Product catalog
-
-### JSON File Storage
-- Fallback when MONGO_URI not set
-- Location: `backend/data/db.json`
-- Good for development/MVP
-
----
-
-## 📄 Excel Export
-
-### Access Excel Export
-
-**Admin Panel:**
-1. Login to `/admin`
-2. Click **Export Orders**
-3. File downloads as `farmfura-orders-YYYY-MM-DD.xlsx`
-
-**API Endpoint:**
-```bash
-GET /api/admin/orders/export
-Authorization: Bearer <admin-token>
-```
-
-### Excel Columns
-- Order ID
-- Buyer Name
-- Phone
-- Vegetable Name
-- Quantity & Unit
-- Unit Price
-- Line Total
-- Delivery Fee
-- Order Total
-- Payment Method
-- Status
-- Delivery Date
-- Order Date
-
----
-
-## 🔧 API Reference
-
-See **API_DOCUMENTATION.md** for complete API reference:
-- Authentication endpoints
-- Product endpoints
-- Order endpoints
-- Admin endpoints
-- Error responses
-- cURL examples
-
----
-
-## 🌐 Environment Variables
-
-### Required for Production
-
-```env
-# Server
-PORT=3001
-NODE_ENV=production
-
-# Authentication
-JWT_SECRET=<32-char-minimum-random-string>
-ADMIN_PHONE_PEPPER=<secret>
-ADMIN_PHONE_HASH=<sha256-hash>
-
-# MongoDB
-MONGO_URI=<mongodb-atlas-connection-string>
-MONGO_DB_NAME=farmfura
-
-# Firebase (Optional but recommended)
-FIREBASE_SERVICE_ACCOUNT_JSON=<json-blob>
-```
-
-For detailed setup: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
-
----
-
-## 📱 Testing
-
-### Test OTP Flow
-```bash
-# Send OTP
-curl -X POST http://localhost:3001/api/auth/send-otp \
-  -H "Content-Type: application/json" \
-  -d '{"phone":"9876543210"}'
-
-# Check console for OTP, then verify
-curl -X POST http://localhost:3001/api/auth/verify-otp \
-  -H "Content-Type: application/json" \
-  -d '{"phone":"9876543210","otp":"123456"}'
-```
-
-### Test Orders
-1. Login as buyer
-2. Add products to cart
-3. Create order
-4. Check MongoDB (if enabled)
-5. Export to Excel from admin panel
-
----
-
-## 🐛 Troubleshooting
-
-### MongoDB Connection Failed
-- Verify connection string is correct
-- Check IP is whitelisted in MongoDB Atlas
-- Ensure credentials are URL-encoded
-
-### Firebase Not Working
-- Verify service account JSON is valid
-- Check Firebase project exists
-- Ensure OTP is enabled in Firebase
-
-### Port Already in Use
-```bash
-# Kill process on port 3001
-lsof -ti:3001 | xargs kill -9
-```
-
-For more help: [DEPLOYMENT_GUIDE.md#troubleshooting](DEPLOYMENT_GUIDE.md#troubleshooting)
-
----
-
-## 📖 Documentation
-
-- [**DEPLOYMENT_GUIDE.md**](DEPLOYMENT_GUIDE.md) - Complete setup & deployment
-- [**API_DOCUMENTATION.md**](API_DOCUMENTATION.md) - API reference
-- [**BACKEND_STRUCTURE.md**](BACKEND_STRUCTURE.md) - Backend architecture
-
----
-
-## 🔒 Security Notes
-
-1. **Change JWT_SECRET** - Generate unique secret for production
-2. **Change ADMIN_PHONE_PEPPER** - Use custom pepper
-3. **Use strong admin phone hash** - Run setup.js to generate
-4. **HTTPS only** - Use reverse proxy (Nginx) for self-hosted
-5. **MongoDB credentials** - Use read-only where possible
-6. **Firebase service account** - Keep JSON file private
-
----
-
-## 📞 Support & Contribution
-
-For issues:
-1. Check [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md#troubleshooting)
-2. Review API documentation
-3. Check backend logs in development
+## 🔒 Environment & Security
+Ensure you configure your `.env` files with:
+- `MONGO_URI`: Your MongoDB Atlas connection string.
+- `JWT_SECRET`: For secure authentication.
+- `FIREBASE_SERVICE_ACCOUNT_JSON`: For phone OTP integration.
 
 ---
 
 ## 📄 License
-
-Private project - All rights reserved
-- Or enter the registered admin mobile number in the buyer login. After OTP verification, the app redirects to `/admin`.
-
-## Admin Pricing
-
-Products are not visible to buyers until the admin sets a buyer-facing daily price.
-
-1. Open `/admin`
-2. Log in with the registered admin mobile number
-3. Go to the **Price** tab
-4. Update daily prices using the vegetable image, name, unit, and price fields
-
-## Admin Orders
-
-Admin can:
-
-- View all orders
-- Update status: `Pending`, `Accepted`, `Packed`, `Out For Delivery`, `Delivered`, `Cancelled`
-- See dashboard cards for total orders, pending orders, products, and revenue
-- Export orders to Excel from the **Orders** page
-
-## Firebase + MongoDB MVP Setup
-
-Firebase handles phone OTP identity:
-
-1. Create a Firebase project
-2. Enable Authentication > Phone provider
-3. Add the web app config to `frontend/.env`
-4. Add Firebase Admin service account JSON to `FIREBASE_SERVICE_ACCOUNT_JSON`
-
-MongoDB handles long-term startup data:
-
-1. Create a MongoDB Atlas cluster
-2. Create a database user
-3. Allow your server IP in Network Access
-4. Set `MONGO_URI`
-
-The repo includes Mongoose models for:
-
-- `users`
-- `products`
-- `orders`
-
-## Data
-
-Development data is stored in:
-
-```text
-backend/data/db.json
+Private Project - © 2025 FARMFURA Ecosystem.
+All rights reserved.
+"Fresh, Hygiene & Simple."
 ```
-
-For serious production use, move data storage to PostgreSQL or MongoDB and connect OTP delivery to an SMS provider.

@@ -15,6 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
+import java.util.Locale
 import com.farmfura.app.ui.components.FadedBackgroundLogo
 import com.farmfura.app.ui.components.TopLeftAppIcon
 
@@ -65,7 +66,7 @@ fun CheckoutScreen(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text("Total to Pay", style = MaterialTheme.typography.titleMedium)
-                        Text("₹${String.format("%.2f", total)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                        Text("₹${String.format(Locale.US, "%.2f", total)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                     }
                     Spacer(modifier = Modifier.height(16.dp))
                     Button(
@@ -160,17 +161,17 @@ fun CheckoutScreen(
                         items.forEach { item ->
                             Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                                 Text("${item.name} (${item.quantity} ${item.unit})", fontSize = 14.sp)
-                                Text("₹${String.format("%.2f", item.price * item.quantity)}", fontSize = 14.sp)
+                                Text("₹${String.format(Locale.US, "%.2f", item.price * item.quantity)}", fontSize = 14.sp)
                             }
                         }
                         Divider(modifier = Modifier.padding(vertical = 8.dp))
                         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text("Subtotal", fontSize = 14.sp)
-                            Text("₹${String.format("%.2f", subtotal)}", fontSize = 14.sp)
+                            Text("₹${String.format(Locale.US, "%.2f", subtotal)}", fontSize = 14.sp)
                         }
                         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text("Delivery Charge", fontSize = 14.sp)
-                            Text("₹${String.format("%.2f", deliveryCharge)}", fontSize = 14.sp)
+                            Text("₹${String.format(Locale.US, "%.2f", deliveryCharge)}", fontSize = 14.sp)
                         }
                     }
                 }

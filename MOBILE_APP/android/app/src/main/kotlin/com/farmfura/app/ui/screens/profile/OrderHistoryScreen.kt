@@ -13,6 +13,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import java.util.Locale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -104,7 +105,7 @@ fun OrderCard(order: Order) {
             order.items.forEach { item ->
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text("${item.quantity}x ${item.name}", fontSize = 14.sp)
-                    Text("₹${String.format("%.2f", item.price * item.quantity)}", fontSize = 14.sp)
+                    Text("₹${String.format(Locale.US, "%.2f", item.price * item.quantity)}", fontSize = 14.sp)
                 }
                 Spacer(modifier = Modifier.height(4.dp))
             }
@@ -114,7 +115,7 @@ fun OrderCard(order: Order) {
             Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                 Column {
                     Text("Total Amount", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text("₹${String.format("%.2f", order.total)}", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
+                    Text("₹${String.format(Locale.US, "%.2f", order.total)}", fontWeight = FontWeight.Bold, fontSize = 18.sp, color = MaterialTheme.colorScheme.primary)
                 }
                 
                 Button(

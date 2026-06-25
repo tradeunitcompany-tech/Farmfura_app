@@ -19,6 +19,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
+import java.util.Locale
 import com.farmfura.app.data.local.CartItem
 import com.farmfura.app.ui.components.FadedBackgroundLogo
 import com.farmfura.app.ui.components.TopLeftAppIcon
@@ -64,7 +65,7 @@ fun CartScreen(
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text("Total Amount", style = MaterialTheme.typography.titleMedium)
-                            Text("₹${String.format("%.2f", total)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                            Text("₹${String.format(Locale.US, "%.2f", total)}", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                         }
                         Spacer(modifier = Modifier.height(16.dp))
                         Button(
