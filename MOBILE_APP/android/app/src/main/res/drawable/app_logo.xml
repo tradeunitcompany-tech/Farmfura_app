@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Circle Background (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,100m-98,0a98,98 0,1 1,196 0a98,98 0,1 1,-196 0" />
+
+    <!-- Sunset Sky (Orange) -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M100,20 A80,80 0 0 1 180,100 L20,100 A80,80 0 0 1 100,20 Z" />
+
+    <!-- White Sun -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,75m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+
+    <!-- Dark Green Mountains -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M20,100 L65,45 L100,85 L140,55 L180,100 Z" />
+
+    <!-- Light Green Fields -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,100 L100,185 L180,100 Z" />
+
+    <!-- Perspective Lines -->
+    <path
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="1.5"
+        android:pathData="M100,100 L80,185 M100,100 L100,185 M100,100 L120,185" />
+
+    <!-- Banner (White with Black Outline) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.5"
+        android:pathData="M15,92 L185,92 L185,122 L15,122 Z" />
+
+    <!-- FARMFURA Text Graphic -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M45,100 L155,100 L155,115 L45,115 Z" />
+
+    <!-- EST 2025 Graphic -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M85,160 L115,160 L115,170 L85,170 Z" />
+
+    <!-- Outer Thick Black Ring -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="6"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0" />
+
+</vector>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">फार्मफुरा</string>
+    <string name="login_title">फार्मफुरा में आपका स्वागत है</string>
+    <string name="login_subtitle">ताज़ा सब्ज़ियाँ, सीधे आपके द्वार।</string>
+    <string name="phone_hint">फ़ोन नंबर</string>
+    <string name="otp_hint">ओटीपी दर्ज करें</string>
+    <string name="send_otp">ओटीपी भेजें</string>
+    <string name="verify_login">सत्यापित करें और लॉगिन करें</string>
+    <string name="change_phone">फ़ोन नंबर बदलें</string>
+    <string name="home">होम</string>
+    <string name="cart">कार्ट</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="orders">मेरे ऑर्डर</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="dark_mode">डार्क थीम</string>
+    <string name="language">भाषा</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="search_hint">ताज़ा सब्ज़ियाँ खोजें...</string>
+    <string name="add_to_cart">कार्ट में जोड़ें</string>
+    <string name="checkout">चेकआउट</string>
+    <string name="total">कुल</string>
+    <string name="order_history">ऑर्डर इतिहास</string>
+    <string name="ai_assistant">एआई सहायक</string>
+    <string name="chat_placeholder">फार्मफुरा के बारे में कुछ भी पूछें...</string>
+</resources>

@@ -1,0 +1,22 @@
+{
+  "users": {},
+  "otpSessions": {
+    "7619240781": {
+      "otp": "717045",
+      "createdAt": 1781588680659
+    },
+    "7619240871": {
+      "otp": "492648",
+      "createdAt": 1781590954215
+    }
+  },
+  "adminOtpSessions": {},
+  "orders": [],
+  "pendingOrders": [],
+  "productOverrides": {},
+  "productDisplay": {},
+  "customVegetables": [],
+  "settings": {
+    "deliveryCharge": 15
+  }
+}

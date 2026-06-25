@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ಫಾರ್ಮ್‌ಫುರಾ</string>
+    <string name="login_title">ಫಾರ್ಮ್‌ಫುರಾಗೆ ಸುಸ್ವಾಗತ</string>
+    <string name="login_subtitle">ತಾಜಾ ತರಕಾರಿಗಳು, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.</string>
+    <string name="phone_hint">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="otp_hint">ಒಟಿಪಿ ನಮೂದಿಸಿ</string>
+    <string name="send_otp">ಒಟಿಪಿ ಕಳುಹಿಸಿ</string>
+    <string name="verify_login">ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="change_phone">ಫೋನ್ ಸಂಖ್ಯೆ ಬದಲಾಯಿಸಿ</string>
+    <string name="home">ಹೋಮ್</string>
+    <string name="cart">ಕಾರ್ಟ್</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="orders">ನನ್ನ ಆರ್ಡರ್‌ಗಳು</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="dark_mode">ಡಾರ್ಕ್ ಥೀಮ್</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="logout">ಲೋಗ್ಔಟ್</string>
+    <string name="search_hint">ತಾಜಾ ತರಕಾರಿಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="add_to_cart">ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string name="checkout">ಚೆಕ್‌ಔಟ್</string>
+    <string name="total">ಒಟ್ಟು</string>
+    <string name="order_history">ಆರ್ಡರ್ ಇತಿಹಾಸ</string>
+    <string name="ai_assistant">ಎಐ ಸಹಾಯಕ</string>
+    <string name="chat_placeholder">ಫಾರ್ಮ್‌ಫುರಾ ಬಗ್ಗೆ ಏನನ್ನಾದರೂ ಕೇಳಿ...</string>
+</resources>

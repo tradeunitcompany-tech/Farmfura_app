@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "install:all": "npm --prefix backend install && npm --prefix frontend install",
-    "build": "npm --prefix frontend run build",
-    "start": "npm --prefix backend start",
-    "dev:backend": "npm --prefix backend run dev",
-    "dev:frontend": "npm --prefix frontend run dev",
+    "install:all": "npm --prefix WEBSITE/backend install && npm --prefix WEBSITE/frontend install && npm --prefix MOBILE_APP/backend install",
+    "build:web": "npm --prefix WEBSITE/frontend run build",
+    "dev:web-backend": "npm --prefix WEBSITE/backend run dev",
+    "dev:web-frontend": "npm --prefix WEBSITE/frontend run dev",
+    "dev:mobile-backend": "npm --prefix MOBILE_APP/backend run dev",
     "postinstall": "npm run install:all"
   },
   "engines": {
